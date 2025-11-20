@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tradiciones y Costumbres - Cultura Viva</title>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            background-color: #fff0f5;
+            color: #333;
+            line-height: 1.8;
+        }
+
+        /* --- HEADER CON IMAGEN DE FONDO --- */
+        header {
+            background-image: url('fondo_tradiciones.jpg'); /* 🔹 Cambia por tu imagen */
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: white;
+            text-align: center;
+            padding: 6rem 1rem;
+            position: relative;
+        }
+
+        header::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.5);
+            z-index: 0;
+        }
+
+        header h1, header a {
+            position: relative;
+            z-index: 1;
+        }
+
+        header h1 {
+            margin-bottom: 1rem;
+            font-size: 2.8rem;
+            text-shadow: 3px 3px 6px rgba(0,0,0,0.7);
+        }
+
+        header a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+            border: 2px solid #fff;
+            padding: 0.4rem 1rem;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+
+        header a:hover {
+            background-color: white;
+            color: #ff4d6d;
+        }
+
+        /* --- SECCIONES --- */
+        section {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 2rem;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        section h2 {
+            color: #ff4d6d;
+            text-align: center;
+            margin-bottom: 1rem;
+        }
+
+        .tradicion {
+            margin-bottom: 2rem;
+        }
+
+        .tradicion img {
+            width: 100%;
+            border-radius: 10px;
+            margin-top: 1rem;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+        }
+
+        .tradicion p {
+            text-align: justify;
+        }
+
+        footer {
+            text-align: center;
+            background-color: #ff4d6d;
+            color: white;
+            padding: 1rem;
+            margin-top: 2rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Tradiciones y Costumbres</h1>
+        <a href="index.html">← Volver al inicio</a>
+    </header>
+
+    <section>
+        <div class="tradicion">
+            <h2>Xantolo</h2>
+            <p>Xantolo es la celebración del Día de Muertos en la región de la Huasteca Potosina. Se caracteriza por ofrendas, danzas, disfraces coloridos y música tradicional. Es una fiesta que honra a los antepasados y refuerza los lazos comunitarios.</p>
+            <img src="Xantolo.jpg" alt="Xantolo">
+        </div>
+
+        <div class="tradicion">
+            <h2>Fiesta Patronal</h2>
+            <p>La Fiesta Patronal celebra al santo patrón del pueblo con procesiones, misas, ferias gastronómicas y juegos tradicionales. Es un momento de unión comunitaria donde se mezclan la devoción religiosa y la diversión popular.</p>
+            <img src="Patronal.jpg" alt="Fiesta Patronal">
+        </div>
+
+        <div class="tradicion">
+            <h2>Semana Santa</h2>
+            <p>Durante Semana Santa se realizan representaciones de la pasión de Cristo, procesiones y eventos culturales. Esta celebración combina la espiritualidad con tradiciones culturales que involucran a toda la comunidad.</p>
+            <img src="semana.jpg" alt="Semana Santa">
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Cultura Viva | Tradiciones y Costumbres</p>
+    </footer>
+</body>
+</html>
+
+

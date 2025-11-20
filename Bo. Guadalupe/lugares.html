@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lugares Turísticos - Cultura Viva</title>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            background-color: #eaf7ff;
+            color: #333;
+        }
+
+        /* --- HEADER CON IMAGEN DE FONDO --- */
+        header {
+            background-image: url('2.jpg'); /* 🔹 Cambia por tu imagen */
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: white;
+            text-align: center;
+            padding: 6rem 1rem;
+            position: relative;
+        }
+
+        header::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.5);
+            z-index: 0;
+        }
+
+        header h1, header a {
+            position: relative;
+            z-index: 1;
+        }
+
+        header h1 {
+            margin-bottom: 1rem;
+            font-size: 2.8rem;
+            text-shadow: 3px 3px 6px rgba(0,0,0,0.7);
+        }
+
+        header a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+            border: 2px solid #fff;
+            padding: 0.4rem 1rem;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+
+        header a:hover {
+            background-color: white;
+            color: #33ccff;
+        }
+
+        /* --- GALERÍA DE IMÁGENES --- */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            max-width: 1000px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            display: block;
+            transition: transform 0.3s ease;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.05);
+        }
+
+        /* Texto en la base de la imagen */
+        .caption {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background-color: rgba(0,0,0,0.6);
+            color: #fff;
+            padding: 0.8rem;
+            text-align: center;
+            font-weight: bold;
+            font-size: 1rem;
+        }
+
+        footer {
+            text-align: center;
+            background-color: #33ccff;
+            color: white;
+            padding: 1rem;
+            margin-top: 2rem;
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Lugares Turísticos</h1>
+        <a href="Barrio de Duadalupe.html">← Volver al inicio</a>
+    </header>
+
+    <section class="gallery">
+        <div class="gallery-item">
+            <img src="Piedra china.jpg" alt="Playa Exótica">
+            <div class="caption">Piedra China</div>
+        </div>
+        <div class="gallery-item">
+            <img src="Pozo encantado.jpg" alt="Pueblo Mágico">
+            <div class="caption">Pozo Encantado</div>
+        </div>
+        <div class="gallery-item">
+            <img src="Rio.jpg" alt="Montaña Natural">
+            <div class="caption">Rio de Tamán</div>
+        </div>
+    </section>
+</body>
+</html>
+
